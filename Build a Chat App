@@ -1,0 +1,4 @@
+cd /workspaces/back-end-development-and-apis/build-a-chat-app
+rm -rf /tmp/chat && mkdir /tmp/chat && cp -r server.js package.json public /tmp/chat && cd /tmp/chat \
+&& git init -b main && git add . && git commit -m "Chat app" \
+&& gh repo create chat-app --public --source=. --push
